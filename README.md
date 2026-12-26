@@ -31,37 +31,44 @@
 
 ## 👨‍💻 ABOUT ME
 
+<h2 align="center">👨‍💻 About Me</h2>
+
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="60%" valign="top">
 
-<h3 align="center">🚀 Who Am I?</h3>
+### Hey! I'm Harsh Chaturvedi 👋
+
+I'm an enthusiastic Artificial Intelligence and Data Science student with a strong interest in building intelligent solutions and exploring emerging technologies.
+
+Currently pursuing my B.Tech in Artificial Intelligence & Data Science, I'm continuously working on improving my programming, analytical thinking, and problem-solving skills.
+
+I believe in learning by building real-world projects and turning theoretical knowledge into practical applications.
 
 - 🎓 B.Tech – Artificial Intelligence & Data Science
-- 🤖 Passionate about Artificial Intelligence
-- 🐍 Exploring Python Programming
-- 📊 Interested in Data Science
-- 🧠 Learning Machine Learning
-- 💡 Love solving problems with technology
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 🐍 Developing my Python programming skills
+- 📊 Interested in Data Analytics & Visualization
+- 🧠 Practicing Data Structures & Algorithms
+- 💻 Building projects and exploring new technologies
+- 🤝 Open to learning and collaborating with developers
+- 🪖 NCC Cadet – Discipline, Leadership & Teamwork
 
 </td>
 
-<td width="50%" valign="top">
+<td width="40%" align="center">
 
-<h3 align="center">⚡ My Journey</h3>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,mysql,git,github" />
 
-- 🔭 Working on AI & Python Projects
-- 🌱 Learning ML & Deep Learning
-- 🤝 Open to Open Source Collaboration
-- 💬 Ask me about Python & AI
-- 🪖 NCC Cadet
-- 🎯 Aspiring AI/ML Engineer
+<br/><br/>
+
+### My Goal
+
+To become an AI/ML Engineer and build technology that solves meaningful real-world problems.
 
 </td>
 </tr>
 </table>
-
----
 
 ## 🧠 AREAS OF INTEREST
 
