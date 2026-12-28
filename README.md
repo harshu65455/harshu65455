@@ -119,17 +119,21 @@ To become an AI/ML Engineer and build technology that solves meaningful real-wor
 
 ---
 
-## 📊 GITHUB ANALYTICS
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harshu65455&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<a href="https://github.com/harshu65455">
 
-<img width="49%" src="https://streak-stats.demolab.com?user=harshu65455&theme=tokyonight&hide_border=true"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=harshu65455&theme=github-dark-blue&hide_border=true&border_radius=12" alt="GitHub Streak"/>
+
+</a>
 
 <br/><br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshu65455&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshu65455&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
 
 </div>
 
@@ -170,17 +174,38 @@ To become an AI/ML Engineer and build technology that solves meaningful real-wor
 
 ---
 
-## 💻 FEATURED PROJECT
+## Featured Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 harshuu-sAi
+
+An AI-focused project exploring intelligent applications and practical development.
+
+**Technology:** AI | Python
 
 <a href="https://github.com/harshu65455/harshuu-sAi">
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshu65455&repo=harshuu-sAi&theme=tokyonight&hide_border=true"/>
-
+<img src="https://img.shields.io/badge/View_Project-58A6FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</div>
+</td>
+<td width="50%" valign="top">
+
+### 🧩 LeetCode Solutions
+
+My programming journey through Data Structures and Algorithms, with Python solutions to coding problems.
+
+**Technology:** Python | DSA
+
+<a href="https://github.com/harshu65455/LeetCode-Solutions">
+<img src="https://img.shields.io/badge/View_Solutions-FFA116?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
