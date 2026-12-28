@@ -138,16 +138,6 @@ To become an AI/ML Engineer and build technology that solves meaningful real-wor
 </div>
 
 ---
-
-## 📈 CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshu65455&bg_color=0d1117&color=00d4ff&line=7b2ff7&point=ffffff&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Graph"/>
-
-</div>
-
----
 ## 🧩 LEETCODE JOURNEY
 
 <div align="center">
@@ -164,11 +154,23 @@ To become an AI/ML Engineer and build technology that solves meaningful real-wor
 
 </div>
 
-## 🏆 GITHUB ACHIEVEMENTS
+---
+
+## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=harshu65455&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4"/>
+<a href="https://github.com/harshu65455">
+<img src="https://img.shields.io/badge/GitHub-Developer-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://github.com/harshu65455?tab=repositories">
+<img src="https://img.shields.io/badge/Public-Repositories-2ea44f?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://leetcode.com/u/harshu9922/">
+<img src="https://img.shields.io/badge/LeetCode-Problem_Solver-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
 
 </div>
 
