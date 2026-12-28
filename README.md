@@ -144,6 +144,21 @@ To become an AI/ML Engineer and build technology that solves meaningful real-wor
 </div>
 
 ---
+## 🧩 LEETCODE JOURNEY
+
+<div align="center">
+
+<a href="https://leetcode.com/u/harshu9922/">
+
+<img src="https://img.shields.io/badge/LeetCode-harshu9922-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+
+</a>
+
+<br/><br/>
+
+<img src="https://leetcard.jacoblin.cool/harshu9922?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="80%"/>
+
+</div>
 
 ## 🏆 GITHUB ACHIEVEMENTS
 
