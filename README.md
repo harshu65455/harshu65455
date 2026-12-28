@@ -210,6 +210,13 @@ My programming journey through Data Structures and Algorithms, with Python solut
 </table>
 
 ---
+<h2 align="center">3D Contribution Calendar</h2>
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg"
+       width="100%"
+       alt="Harsh's 3D GitHub Contribution Calendar"/>
+</div>
 
 <div align="center">
 
