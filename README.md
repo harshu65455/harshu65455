@@ -83,41 +83,22 @@ To become an AI/ML Engineer and build technology that solves meaningful real-wor
 
 ---
 
-## 🛠️ TECHNOLOGY STACK
+## 🛠️ Technology Stack
 
-### 💻 Programming Languages
+### Programming Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,html"/>
+</p>
 
-<div align="center">
+### Development & Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=github,vscode,flask,mysql,firebase"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=python,c,html,css&theme=dark"/>
-
-</div>
-
-### 🤖 AI / ML & Data Science
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&theme=dark"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
-
-</div>
-
-### 🌐 Development & Database
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=flask,bootstrap,firebase,mysql,git,github&theme=dark"/>
-
-</div>
-
----
+### Currently Exploring
+<p align="center">
+  Artificial Intelligence • Machine Learning • Data Science
+</p>
 
 ---
 
