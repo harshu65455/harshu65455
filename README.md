@@ -106,19 +106,28 @@ To become an AI/ML Engineer and build technology that solves meaningful real-wor
 
 <div align="center">
 
-<a href="https://github.com/harshu65455">
+📊 GitHub Analytics
 
-<img width="90%" src="https://streak-stats.demolab.com?user=harshu65455&theme=github-dark-blue&hide_border=true&border_radius=12" alt="GitHub Streak"/>
+<br/>
 
-</a>
+📈 GitHub Stats
 
-<br/><br/>
+<img width="90%" src="https://github-readme-stats.shion.dev/api?username=harshu65455&theme=dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&border_color=30363D&show_icons=true" alt="GitHub Stats"/>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshu65455&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+🔥 Contribution Streak
 
+<img width="90%" src="https://streak-stats.demolab.com/?user=harshu65455&theme=github-dark-blue&hide_border=true&border_radius=12" alt="GitHub Streak"/>
+
+💻 Most Used Languages
+
+<img width="90%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=harshu65455&theme=dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=30363D&layout=compact&langs_count=8" alt="Most Used Languages"/>
+
+📉 Contribution Graph
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshu65455&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Harsh%20Chaturvedi's%20Contribution%20Graph" alt="Contribution Graph"/>
 </div>
 
----
+⸻
 ## 🧩 LEETCODE JOURNEY
 
 <div align="center">
