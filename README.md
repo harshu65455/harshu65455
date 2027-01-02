@@ -104,12 +104,6 @@ To become an AI/ML Engineer and build technology that solves meaningful real-wor
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-
-📊 GitHub Analytics
-
-<br/>
-
 📈 GitHub Stats
 
 <img width="90%" src="https://github-readme-stats.shion.dev/api?username=harshu65455&theme=dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&border_color=30363D&show_icons=true" alt="GitHub Stats"/>
